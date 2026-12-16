@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:49:27.959Z",
+  "generatedAt": "2026-12-16T13:00:09.849Z",
   "queries": [
     "ubuntu",
     "debian",
@@ -11,7 +11,7 @@
     "windows"
   ],
   "category": "all",
-  "totalResults": 25,
+  "totalResults": 24,
   "totalProviders": 11,
   "providers": [
     {
@@ -19,97 +19,80 @@
       "name": "Academic Torrents",
       "hits": 0,
       "ok": true,
-      "totalMs": 979
+      "totalMs": 377
     },
     {
       "id": "archive",
       "name": "Internet Archive",
       "hits": 0,
       "ok": true,
-      "totalMs": 847
+      "totalMs": 1564
     },
     {
       "id": "linuxtracker",
       "name": "LinuxTracker",
       "hits": 0,
       "ok": true,
-      "totalMs": 2996
+      "totalMs": 3268
     },
     {
       "id": "eztv",
       "name": "EZTV",
       "hits": 0,
       "ok": true,
-      "totalMs": 551
+      "totalMs": 373
     },
     {
       "id": "nyaa",
       "name": "Nyaa",
-      "hits": 191,
+      "hits": 190,
       "ok": true,
-      "totalMs": 8203
+      "totalMs": 9744
     },
     {
       "id": "yts",
       "name": "YTS",
       "hits": 0,
       "ok": true,
-      "totalMs": 556
+      "totalMs": 470
     },
     {
       "id": "knaben",
       "name": "Knaben",
       "hits": 0,
       "ok": true,
-      "totalMs": 1934
+      "totalMs": 2172
     },
     {
       "id": "bitsearch",
       "name": "BitSearch",
       "hits": 0,
       "ok": true,
-      "totalMs": 718
+      "totalMs": 550
     },
     {
       "id": "tokyotoshokan",
       "name": "TokyoToshokan",
       "hits": 0,
       "ok": true,
-      "totalMs": 852
+      "totalMs": 541
     },
     {
       "id": "torrentdownload",
       "name": "TorrentDownload",
       "hits": 0,
       "ok": true,
-      "totalMs": 888
+      "totalMs": 584
     },
     {
       "id": "1337x",
       "name": "1337x",
       "hits": 0,
       "ok": true,
-      "totalMs": 3309
+      "totalMs": 2200
     }
   ],
   "results": [
-    {
-      "name": "Koha Live CD Release 3 (3.0.4 Ubuntu 9.10 Desktop x86)",
-      "magnet": "",
-      "torrentFile": "",
-      "size": "624.0 MiB",
-      "sizeBytes": 654311424,
-      "seeders": 0,
-      "leechers": 1,
-      "completed": 0,
-      "date": "2009-11-03 07:03",
-      "category": "Anime",
-      "provider": "Nyaa",
-      "providerId": "nyaa",
-      "detailsUrl": "/view/96659",
-      "description": "",
-      "query": "ubuntu"
-    },
     {
       "name": "10 [Debian] Sakura Trick [BD 1080p Hi10] [FLAC]",
       "magnet": "",
@@ -134,7 +117,7 @@
       "size": "456.4 MiB",
       "sizeBytes": 478570086,
       "seeders": 4,
-      "leechers": 0,
+      "leechers": 3,
       "completed": 186,
       "date": "2026-11-14 12:17",
       "category": "Anime",
@@ -150,7 +133,7 @@
       "torrentFile": "",
       "size": "67.1 MiB",
       "sizeBytes": 70359450,
-      "seeders": 1,
+      "seeders": 2,
       "leechers": 0,
       "completed": 271,
       "date": "2014-12-25 18:57",
@@ -269,7 +252,7 @@
       "torrentFile": "",
       "size": "1.1 GiB",
       "sizeBytes": 1181116006,
-      "seeders": 105,
+      "seeders": 104,
       "leechers": 0,
       "completed": 2423,
       "date": "2026-09-05 09:05",
@@ -286,7 +269,7 @@
       "torrentFile": "",
       "size": "1.0 GiB",
       "sizeBytes": 1073741824,
-      "seeders": 85,
+      "seeders": 87,
       "leechers": 0,
       "completed": 2427,
       "date": "2026-08-08 09:02",
@@ -303,7 +286,7 @@
       "torrentFile": "",
       "size": "1.1 GiB",
       "sizeBytes": 1181116006,
-      "seeders": 68,
+      "seeders": 67,
       "leechers": 0,
       "completed": 2291,
       "date": "2026-07-25 09:02",
@@ -320,7 +303,7 @@
       "torrentFile": "",
       "size": "1.1 GiB",
       "sizeBytes": 1181116006,
-      "seeders": 62,
+      "seeders": 55,
       "leechers": 0,
       "completed": 2078,
       "date": "2026-07-18 09:02",
@@ -337,7 +320,7 @@
       "torrentFile": "",
       "size": "1.4 GiB",
       "sizeBytes": 1503238554,
-      "seeders": 35,
+      "seeders": 34,
       "leechers": 0,
       "completed": 1518,
       "date": "2026-08-30 03:09",
@@ -354,7 +337,7 @@
       "torrentFile": "",
       "size": "1.4 GiB",
       "sizeBytes": 1503238554,
-      "seeders": 35,
+      "seeders": 34,
       "leechers": 0,
       "completed": 964,
       "date": "2026-07-18 09:31",
@@ -388,7 +371,7 @@
       "torrentFile": "",
       "size": "1.4 GiB",
       "sizeBytes": 1503238554,
-      "seeders": 31,
+      "seeders": 30,
       "leechers": 0,
       "completed": 914,
       "date": "2026-08-01 09:32",
@@ -405,9 +388,9 @@
       "torrentFile": "",
       "size": "11.8 GiB",
       "sizeBytes": 12670153523,
-      "seeders": 22,
+      "seeders": 21,
       "leechers": 2,
-      "completed": 7836,
+      "completed": 7838,
       "date": "2024-04-26 20:13",
       "category": "Anime",
       "provider": "Nyaa",
@@ -422,9 +405,9 @@
       "torrentFile": "",
       "size": "18.0 GiB",
       "sizeBytes": 19327352832,
-      "seeders": 8,
-      "leechers": 3,
-      "completed": 5138,
+      "seeders": 10,
+      "leechers": 2,
+      "completed": 5140,
       "date": "2024-04-26 21:44",
       "category": "Anime",
       "provider": "Nyaa",
@@ -451,36 +434,19 @@
       "query": "windows"
     },
     {
-      "name": "9 Disgaea PC Games Bundle [Windows][Cracked]",
+      "name": "1 NEEDY STREAMER OVERLOAD / NEEDY GIRL OVERDOSE [v1.4.0] [Build 16146878] [Windows]",
       "magnet": "",
       "torrentFile": "",
-      "size": "13.2 GiB",
-      "sizeBytes": 14173392077,
-      "seeders": 5,
-      "leechers": 1,
-      "completed": 1258,
-      "date": "2023-06-05 00:12",
-      "category": "Anime",
-      "provider": "Nyaa",
-      "providerId": "nyaa",
-      "detailsUrl": "/view/1679300#comments",
-      "description": "",
-      "query": "windows"
-    },
-    {
-      "name": "Windows 100% UTAU Perfect Master + Macne & Defo VBs [DVD]",
-      "magnet": "",
-      "torrentFile": "",
-      "size": "7.2 GiB",
-      "sizeBytes": 7730941133,
+      "size": "874.5 MiB",
+      "sizeBytes": 916979712,
       "seeders": 5,
       "leechers": 0,
-      "completed": 495,
-      "date": "2020-07-12 23:36",
+      "completed": 177,
+      "date": "2026-09-21 20:14",
       "category": "Anime",
       "provider": "Nyaa",
       "providerId": "nyaa",
-      "detailsUrl": "/view/1262215",
+      "detailsUrl": "/view/2164743#comments",
       "description": "",
       "query": "windows"
     },
@@ -502,19 +468,36 @@
       "query": "windows"
     },
     {
-      "name": "1 NEEDY STREAMER OVERLOAD / NEEDY GIRL OVERDOSE [v1.4.0] [Build 16146878] [Windows]",
+      "name": "9 Disgaea PC Games Bundle [Windows][Cracked]",
       "magnet": "",
       "torrentFile": "",
-      "size": "874.5 MiB",
-      "sizeBytes": 916979712,
-      "seeders": 3,
-      "leechers": 0,
-      "completed": 177,
-      "date": "2026-09-21 20:14",
+      "size": "13.2 GiB",
+      "sizeBytes": 14173392077,
+      "seeders": 4,
+      "leechers": 1,
+      "completed": 1258,
+      "date": "2023-06-05 00:12",
       "category": "Anime",
       "provider": "Nyaa",
       "providerId": "nyaa",
-      "detailsUrl": "/view/2164743#comments",
+      "detailsUrl": "/view/1679300#comments",
+      "description": "",
+      "query": "windows"
+    },
+    {
+      "name": "2 [FOG] Fuuraiki 3/風雨来記3 JP Windows PC",
+      "magnet": "",
+      "torrentFile": "",
+      "size": "7.4 GiB",
+      "sizeBytes": 7945689498,
+      "seeders": 3,
+      "leechers": 0,
+      "completed": 504,
+      "date": "2023-07-12 09:20",
+      "category": "Anime",
+      "provider": "Nyaa",
+      "providerId": "nyaa",
+      "detailsUrl": "/view/1691976#comments",
       "description": "",
       "query": "windows"
     }
