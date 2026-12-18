@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T06:03:15.527Z",
+  "generatedAt": "2026-12-18T13:31:16.556Z",
   "queries": [
     "ubuntu",
     "debian",
@@ -19,77 +19,77 @@
       "name": "Academic Torrents",
       "hits": 0,
       "ok": true,
-      "totalMs": 850
+      "totalMs": 1085
     },
     {
       "id": "archive",
       "name": "Internet Archive",
       "hits": 0,
       "ok": true,
-      "totalMs": 717
+      "totalMs": 6635
     },
     {
       "id": "linuxtracker",
       "name": "LinuxTracker",
       "hits": 0,
       "ok": true,
-      "totalMs": 3330
+      "totalMs": 2779
     },
     {
       "id": "eztv",
       "name": "EZTV",
       "hits": 0,
       "ok": true,
-      "totalMs": 496
+      "totalMs": 379
     },
     {
       "id": "nyaa",
       "name": "Nyaa",
       "hits": 191,
       "ok": true,
-      "totalMs": 7955
+      "totalMs": 8078
     },
     {
       "id": "yts",
       "name": "YTS",
       "hits": 0,
       "ok": true,
-      "totalMs": 472
+      "totalMs": 491
     },
     {
       "id": "knaben",
       "name": "Knaben",
       "hits": 0,
       "ok": true,
-      "totalMs": 1843
+      "totalMs": 1919
     },
     {
       "id": "bitsearch",
       "name": "BitSearch",
       "hits": 0,
       "ok": true,
-      "totalMs": 650
+      "totalMs": 579
     },
     {
       "id": "tokyotoshokan",
       "name": "TokyoToshokan",
       "hits": 0,
       "ok": true,
-      "totalMs": 727
+      "totalMs": 519
     },
     {
       "id": "torrentdownload",
       "name": "TorrentDownload",
       "hits": 0,
       "ok": true,
-      "totalMs": 705
+      "totalMs": 552
     },
     {
       "id": "1337x",
       "name": "1337x",
       "hits": 0,
       "ok": true,
-      "totalMs": 3041
+      "totalMs": 2295
     }
   ],
   "results": [
@@ -116,7 +116,7 @@
       "torrentFile": "",
       "size": "16.2 GiB",
       "sizeBytes": 17394617549,
-      "seeders": 5,
+      "seeders": 4,
       "leechers": 0,
       "completed": 268,
       "date": "2022-02-03 14:26",
@@ -134,7 +134,7 @@
       "size": "456.4 MiB",
       "sizeBytes": 478570086,
       "seeders": 5,
-      "leechers": 3,
+      "leechers": 5,
       "completed": 187,
       "date": "2026-11-14 12:17",
       "category": "Anime",
@@ -150,7 +150,7 @@
       "torrentFile": "",
       "size": "99.4 MiB",
       "sizeBytes": 104228454,
-      "seeders": 2,
+      "seeders": 1,
       "leechers": 0,
       "completed": 28,
       "date": "2015-03-06 16:33",
@@ -158,40 +158,6 @@
       "provider": "Nyaa",
       "providerId": "nyaa",
       "detailsUrl": "/view/662994",
-      "description": "",
-      "query": "linux"
-    },
-    {
-      "name": "4 EPUBShelf v2.0.0 [A light novel manager][Linux, Windows, macOS]",
-      "magnet": "",
-      "torrentFile": "",
-      "size": "413.3 MiB",
-      "sizeBytes": 433376461,
-      "seeders": 2,
-      "leechers": 1,
-      "completed": 189,
-      "date": "2026-10-15 14:00",
-      "category": "Anime",
-      "provider": "Nyaa",
-      "providerId": "nyaa",
-      "detailsUrl": "/view/2174277#comments",
-      "description": "",
-      "query": "linux"
-    },
-    {
-      "name": "(一般書籍) [開発] Linuxコマンドリファレンス.pdf",
-      "magnet": "",
-      "torrentFile": "",
-      "size": "67.1 MiB",
-      "sizeBytes": 70359450,
-      "seeders": 1,
-      "leechers": 0,
-      "completed": 271,
-      "date": "2014-12-25 18:57",
-      "category": "Anime",
-      "provider": "Nyaa",
-      "providerId": "nyaa",
-      "detailsUrl": "/view/638686",
       "description": "",
       "query": "linux"
     },
@@ -209,6 +175,23 @@
       "provider": "Nyaa",
       "providerId": "nyaa",
       "detailsUrl": "/view/1013299#comments",
+      "description": "",
+      "query": "linux"
+    },
+    {
+      "name": "(一般書籍) [開発] Linuxコマンドリファレンス.pdf",
+      "magnet": "",
+      "torrentFile": "",
+      "size": "67.1 MiB",
+      "sizeBytes": 70359450,
+      "seeders": 0,
+      "leechers": 0,
+      "completed": 271,
+      "date": "2014-12-25 18:57",
+      "category": "Anime",
+      "provider": "Nyaa",
+      "providerId": "nyaa",
+      "detailsUrl": "/view/638686",
       "description": "",
       "query": "linux"
     },
@@ -264,21 +247,21 @@
       "query": "linux"
     },
     {
-      "name": "3 An Archdemon's Dilemma - How To Love Your Elf Bride v01-15 (2019-2026) (Digital) (1r0n, Ushi)",
+      "name": "[Linux] Disgaea 2 PC",
       "magnet": "",
       "torrentFile": "",
-      "size": "8.5 GiB",
-      "sizeBytes": 9126805504,
-      "seeders": 96,
-      "leechers": 19,
-      "completed": 479,
-      "date": "2026-12-17 01:22",
+      "size": "777.4 MiB",
+      "sizeBytes": 815162982,
+      "seeders": 0,
+      "leechers": 0,
+      "completed": 100,
+      "date": "2020-11-12 05:15",
       "category": "Anime",
       "provider": "Nyaa",
       "providerId": "nyaa",
-      "detailsUrl": "/view/2198223#comments",
+      "detailsUrl": "/view/1301343",
       "description": "",
-      "query": "arch"
+      "query": "linux"
     },
     {
       "name": "[ToonsHub] Honzuki no Gekokujou S04E20 1080p AMZN WEB-DL DDP2.0 H.264 (Ascendance of a Bookworm: Adopted Daughter of an Archduke)",
@@ -286,7 +269,7 @@
       "torrentFile": "",
       "size": "1.1 GiB",
       "sizeBytes": 1181116006,
-      "seeders": 93,
+      "seeders": 88,
       "leechers": 0,
       "completed": 2424,
       "date": "2026-09-05 09:05",
@@ -294,6 +277,23 @@
       "provider": "Nyaa",
       "providerId": "nyaa",
       "detailsUrl": "/view/2156508",
+      "description": "",
+      "query": "arch"
+    },
+    {
+      "name": "3 An Archdemon's Dilemma - How To Love Your Elf Bride v01-15 (2019-2026) (Digital) (1r0n, Ushi)",
+      "magnet": "",
+      "torrentFile": "",
+      "size": "8.5 GiB",
+      "sizeBytes": 9126805504,
+      "seeders": 87,
+      "leechers": 17,
+      "completed": 499,
+      "date": "2026-12-17 01:22",
+      "category": "Anime",
+      "provider": "Nyaa",
+      "providerId": "nyaa",
+      "detailsUrl": "/view/2198223#comments",
       "description": "",
       "query": "arch"
     },
@@ -322,7 +322,7 @@
       "sizeBytes": 1181116006,
       "seeders": 64,
       "leechers": 0,
-      "completed": 2292,
+      "completed": 2293,
       "date": "2026-07-25 09:02",
       "category": "Anime",
       "provider": "Nyaa",
@@ -337,9 +337,9 @@
       "torrentFile": "",
       "size": "1.1 GiB",
       "sizeBytes": 1181116006,
-      "seeders": 56,
+      "seeders": 55,
       "leechers": 0,
-      "completed": 2079,
+      "completed": 2080,
       "date": "2026-07-18 09:02",
       "category": "Anime",
       "provider": "Nyaa",
@@ -354,9 +354,9 @@
       "torrentFile": "",
       "size": "1.4 GiB",
       "sizeBytes": 1503238554,
-      "seeders": 34,
+      "seeders": 35,
       "leechers": 0,
-      "completed": 1524,
+      "completed": 1525,
       "date": "2026-08-30 03:09",
       "category": "Anime",
       "provider": "Nyaa",
@@ -371,7 +371,7 @@
       "torrentFile": "",
       "size": "1.4 GiB",
       "sizeBytes": 1503238554,
-      "seeders": 31,
+      "seeders": 33,
       "leechers": 0,
       "completed": 965,
       "date": "2026-07-18 09:31",
@@ -383,19 +383,19 @@
       "query": "arch"
     },
     {
-      "name": "Ascendance of a Bookworm S04E15 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR) (Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen - Ryoushu no Youjo,Ascendance of a Bookworm: Adopted Daughter of an Archduke)",
+      "name": "Ascendance of a Bookworm S04E13 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR) (Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen - Ryoushu no Youjo,Ascendance of a Bookworm: Adopted Daughter of an Archduke)",
       "magnet": "",
       "torrentFile": "",
       "size": "1.4 GiB",
       "sizeBytes": 1503238554,
       "seeders": 31,
       "leechers": 0,
-      "completed": 970,
-      "date": "2026-07-25 09:32",
+      "completed": 928,
+      "date": "2026-07-11 09:34",
       "category": "Anime",
       "provider": "Nyaa",
       "providerId": "nyaa",
-      "detailsUrl": "/view/2137027",
+      "detailsUrl": "/view/2130928",
       "description": "",
       "query": "arch"
     },
@@ -405,8 +405,8 @@
       "torrentFile": "",
       "size": "11.8 GiB",
       "sizeBytes": 12670153523,
-      "seeders": 21,
-      "leechers": 2,
+      "seeders": 25,
+      "leechers": 3,
       "completed": 7845,
       "date": "2024-04-26 20:13",
       "category": "Anime",
@@ -422,9 +422,9 @@
       "torrentFile": "",
       "size": "18.0 GiB",
       "sizeBytes": 19327352832,
-      "seeders": 11,
-      "leechers": 3,
-      "completed": 5152,
+      "seeders": 12,
+      "leechers": 2,
+      "completed": 5153,
       "date": "2024-04-26 21:44",
       "category": "Anime",
       "provider": "Nyaa",
@@ -451,30 +451,13 @@
       "query": "windows"
     },
     {
-      "name": "1 NEEDY STREAMER OVERLOAD / NEEDY GIRL OVERDOSE [v1.4.0] [Build 16146878] [Windows]",
-      "magnet": "",
-      "torrentFile": "",
-      "size": "874.5 MiB",
-      "sizeBytes": 916979712,
-      "seeders": 4,
-      "leechers": 0,
-      "completed": 180,
-      "date": "2026-09-21 20:14",
-      "category": "Anime",
-      "provider": "Nyaa",
-      "providerId": "nyaa",
-      "detailsUrl": "/view/2164743#comments",
-      "description": "",
-      "query": "windows"
-    },
-    {
       "name": "9 Disgaea PC Games Bundle [Windows][Cracked]",
       "magnet": "",
       "torrentFile": "",
       "size": "13.2 GiB",
       "sizeBytes": 14173392077,
-      "seeders": 3,
-      "leechers": 2,
+      "seeders": 4,
+      "leechers": 1,
       "completed": 1259,
       "date": "2023-06-05 00:12",
       "category": "Anime",
@@ -490,7 +473,7 @@
       "torrentFile": "",
       "size": "6.9 GiB",
       "sizeBytes": 7408818586,
-      "seeders": 2,
+      "seeders": 3,
       "leechers": 0,
       "completed": 3167,
       "date": "2016-09-08 05:46",
@@ -507,7 +490,7 @@
       "torrentFile": "",
       "size": "302.0 MiB",
       "sizeBytes": 316669952,
-      "seeders": 2,
+      "seeders": 3,
       "leechers": 0,
       "completed": 133,
       "date": "2025-04-01 09:54",
@@ -515,6 +498,23 @@
       "provider": "Nyaa",
       "providerId": "nyaa",
       "detailsUrl": "/view/1954600#comments",
+      "description": "",
+      "query": "windows"
+    },
+    {
+      "name": "1 NEEDY STREAMER OVERLOAD / NEEDY GIRL OVERDOSE [v1.4.0] [Build 16146878] [Windows]",
+      "magnet": "",
+      "torrentFile": "",
+      "size": "874.5 MiB",
+      "sizeBytes": 916979712,
+      "seeders": 3,
+      "leechers": 0,
+      "completed": 180,
+      "date": "2026-09-21 20:14",
+      "category": "Anime",
+      "provider": "Nyaa",
+      "providerId": "nyaa",
+      "detailsUrl": "/view/2164743#comments",
       "description": "",
       "query": "windows"
     }
