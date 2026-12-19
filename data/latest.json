@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T01:48:28.258Z",
+  "generatedAt": "2026-12-19T07:14:58.267Z",
   "queries": [
     "ubuntu",
     "debian",
@@ -11,7 +11,7 @@
     "windows"
   ],
   "category": "all",
-  "totalResults": 26,
+  "totalResults": 25,
   "totalProviders": 11,
   "providers": [
     {
@@ -19,77 +19,77 @@
       "name": "Academic Torrents",
       "hits": 0,
       "ok": true,
-      "totalMs": 854
+      "totalMs": 782
     },
     {
       "id": "archive",
       "name": "Internet Archive",
       "hits": 0,
       "ok": true,
-      "totalMs": 993
+      "totalMs": 946
     },
     {
       "id": "linuxtracker",
       "name": "LinuxTracker",
       "hits": 0,
       "ok": true,
-      "totalMs": 2795
+      "totalMs": 2724
     },
     {
       "id": "eztv",
       "name": "EZTV",
       "hits": 0,
       "ok": true,
-      "totalMs": 608
+      "totalMs": 304
     },
     {
       "id": "nyaa",
       "name": "Nyaa",
       "hits": 191,
       "ok": true,
-      "totalMs": 8003
+      "totalMs": 8013
     },
     {
       "id": "yts",
       "name": "YTS",
       "hits": 0,
       "ok": true,
-      "totalMs": 381
+      "totalMs": 604
     },
     {
       "id": "knaben",
       "name": "Knaben",
       "hits": 0,
       "ok": true,
-      "totalMs": 1993
+      "totalMs": 1484
     },
     {
       "id": "bitsearch",
       "name": "BitSearch",
       "hits": 0,
       "ok": true,
-      "totalMs": 669
+      "totalMs": 356
     },
     {
       "id": "tokyotoshokan",
       "name": "TokyoToshokan",
       "hits": 0,
       "ok": true,
-      "totalMs": 1312
+      "totalMs": 405
     },
     {
       "id": "torrentdownload",
       "name": "TorrentDownload",
       "hits": 0,
       "ok": true,
-      "totalMs": 862
+      "totalMs": 437
     },
     {
       "id": "1337x",
       "name": "1337x",
       "hits": 0,
       "ok": true,
-      "totalMs": 3425
+      "totalMs": 2115
     }
   ],
   "results": [
@@ -133,14 +133,31 @@
       "torrentFile": "",
       "size": "456.4 MiB",
       "sizeBytes": 478570086,
-      "seeders": 3,
-      "leechers": 5,
-      "completed": 188,
+      "seeders": 4,
+      "leechers": 3,
+      "completed": 189,
       "date": "2026-11-14 12:17",
       "category": "Anime",
       "provider": "Nyaa",
       "providerId": "nyaa",
       "detailsUrl": "/view/2185969",
+      "description": "",
+      "query": "linux"
+    },
+    {
+      "name": "[CG] Mawaru Penguindrum Linux Desktop [AF0C2336].mp4",
+      "magnet": "",
+      "torrentFile": "",
+      "size": "99.4 MiB",
+      "sizeBytes": 104228454,
+      "seeders": 3,
+      "leechers": 0,
+      "completed": 28,
+      "date": "2015-03-06 16:33",
+      "category": "Anime",
+      "provider": "Nyaa",
+      "providerId": "nyaa",
+      "detailsUrl": "/view/662994",
       "description": "",
       "query": "linux"
     },
@@ -162,19 +179,19 @@
       "query": "linux"
     },
     {
-      "name": "[CG] Mawaru Penguindrum Linux Desktop [AF0C2336].mp4",
+      "name": "[CG] Mawaru Penguindrum Linux Desktop [B791DF7F].mkv",
       "magnet": "",
       "torrentFile": "",
-      "size": "99.4 MiB",
-      "sizeBytes": 104228454,
+      "size": "151.3 MiB",
+      "sizeBytes": 158649549,
       "seeders": 1,
       "leechers": 0,
-      "completed": 28,
+      "completed": 39,
       "date": "2015-03-06 16:33",
       "category": "Anime",
       "provider": "Nyaa",
       "providerId": "nyaa",
-      "detailsUrl": "/view/662994",
+      "detailsUrl": "/view/662993",
       "description": "",
       "query": "linux"
     },
@@ -196,6 +213,23 @@
       "query": "linux"
     },
     {
+      "name": "4 EPUBShelf v2.0.0 [A light novel manager][Linux, Windows, macOS]",
+      "magnet": "",
+      "torrentFile": "",
+      "size": "413.3 MiB",
+      "sizeBytes": 433376461,
+      "seeders": 1,
+      "leechers": 0,
+      "completed": 189,
+      "date": "2026-10-15 14:00",
+      "category": "Anime",
+      "provider": "Nyaa",
+      "providerId": "nyaa",
+      "detailsUrl": "/view/2174277#comments",
+      "description": "",
+      "query": "linux"
+    },
+    {
       "name": "[4LS]ks_a1_[linux-x86][FFD2F7FD].tar.bz2",
       "magnet": "",
       "torrentFile": "",
@@ -209,23 +243,6 @@
       "provider": "Nyaa",
       "providerId": "nyaa",
       "detailsUrl": "/view/117344",
-      "description": "",
-      "query": "linux"
-    },
-    {
-      "name": "[CG] Mawaru Penguindrum Linux Desktop [B791DF7F].mkv",
-      "magnet": "",
-      "torrentFile": "",
-      "size": "151.3 MiB",
-      "sizeBytes": 158649549,
-      "seeders": 0,
-      "leechers": 0,
-      "completed": 39,
-      "date": "2015-03-06 16:33",
-      "category": "Anime",
-      "provider": "Nyaa",
-      "providerId": "nyaa",
-      "detailsUrl": "/view/662993",
       "description": "",
       "query": "linux"
     },
@@ -247,29 +264,12 @@
       "query": "linux"
     },
     {
-      "name": "[Linux] Disgaea 2 PC",
-      "magnet": "",
-      "torrentFile": "",
-      "size": "777.4 MiB",
-      "sizeBytes": 815162982,
-      "seeders": 0,
-      "leechers": 1,
-      "completed": 100,
-      "date": "2020-11-12 05:15",
-      "category": "Anime",
-      "provider": "Nyaa",
-      "providerId": "nyaa",
-      "detailsUrl": "/view/1301343",
-      "description": "",
-      "query": "linux"
-    },
-    {
       "name": "[ToonsHub] Honzuki no Gekokujou S04E20 1080p AMZN WEB-DL DDP2.0 H.264 (Ascendance of a Bookworm: Adopted Daughter of an Archduke)",
       "magnet": "",
       "torrentFile": "",
       "size": "1.1 GiB",
       "sizeBytes": 1181116006,
-      "seeders": 92,
+      "seeders": 95,
       "leechers": 0,
       "completed": 2424,
       "date": "2026-09-05 09:05",
@@ -286,7 +286,7 @@
       "torrentFile": "",
       "size": "1.0 GiB",
       "sizeBytes": 1073741824,
-      "seeders": 80,
+      "seeders": 78,
       "leechers": 0,
       "completed": 2428,
       "date": "2026-08-08 09:02",
@@ -304,8 +304,8 @@
       "size": "8.5 GiB",
       "sizeBytes": 9126805504,
       "seeders": 70,
-      "leechers": 16,
-      "completed": 529,
+      "leechers": 18,
+      "completed": 539,
       "date": "2026-12-17 01:22",
       "category": "Anime",
       "provider": "Nyaa",
@@ -320,7 +320,7 @@
       "torrentFile": "",
       "size": "1.1 GiB",
       "sizeBytes": 1181116006,
-      "seeders": 63,
+      "seeders": 62,
       "leechers": 0,
       "completed": 2293,
       "date": "2026-07-25 09:02",
@@ -337,7 +337,7 @@
       "torrentFile": "",
       "size": "1.1 GiB",
       "sizeBytes": 1181116006,
-      "seeders": 55,
+      "seeders": 59,
       "leechers": 0,
       "completed": 2080,
       "date": "2026-07-18 09:02",
@@ -354,7 +354,7 @@
       "torrentFile": "",
       "size": "1.4 GiB",
       "sizeBytes": 1503238554,
-      "seeders": 34,
+      "seeders": 35,
       "leechers": 0,
       "completed": 1525,
       "date": "2026-08-30 03:09",
@@ -371,7 +371,7 @@
       "torrentFile": "",
       "size": "1.4 GiB",
       "sizeBytes": 1503238554,
-      "seeders": 31,
+      "seeders": 32,
       "leechers": 0,
       "completed": 971,
       "date": "2026-07-25 09:32",
@@ -383,19 +383,19 @@
       "query": "arch"
     },
     {
-      "name": "Ascendance of a Bookworm S04E14 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR) (Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen - Ryoushu no Youjo,Ascendance of a Bookworm: Adopted Daughter of an Archduke)",
+      "name": "Ascendance of a Bookworm S04E13 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR) (Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen - Ryoushu no Youjo,Ascendance of a Bookworm: Adopted Daughter of an Archduke)",
       "magnet": "",
       "torrentFile": "",
       "size": "1.4 GiB",
       "sizeBytes": 1503238554,
       "seeders": 30,
       "leechers": 0,
-      "completed": 966,
-      "date": "2026-07-18 09:31",
+      "completed": 929,
+      "date": "2026-07-11 09:34",
       "category": "Anime",
       "provider": "Nyaa",
       "providerId": "nyaa",
-      "detailsUrl": "/view/2134100",
+      "detailsUrl": "/view/2130928",
       "description": "",
       "query": "arch"
     },
@@ -405,9 +405,9 @@
       "torrentFile": "",
       "size": "11.8 GiB",
       "sizeBytes": 12670153523,
-      "seeders": 20,
-      "leechers": 4,
-      "completed": 7849,
+      "seeders": 22,
+      "leechers": 2,
+      "completed": 7850,
       "date": "2024-04-26 20:13",
       "category": "Anime",
       "provider": "Nyaa",
@@ -422,9 +422,9 @@
       "torrentFile": "",
       "size": "18.0 GiB",
       "sizeBytes": 19327352832,
-      "seeders": 15,
+      "seeders": 13,
       "leechers": 3,
-      "completed": 5157,
+      "completed": 5158,
       "date": "2024-04-26 21:44",
       "category": "Anime",
       "provider": "Nyaa",
@@ -456,7 +456,7 @@
       "torrentFile": "",
       "size": "434.3 MiB",
       "sizeBytes": 455396557,
-      "seeders": 6,
+      "seeders": 5,
       "leechers": 0,
       "completed": 354,
       "date": "2025-09-18 17:31",
@@ -468,36 +468,19 @@
       "query": "windows"
     },
     {
-      "name": "Lyric-MPVmerger-windows-x64.zip",
+      "name": "1 [WOWmd-raw] Candy Box (Windows 95)",
       "magnet": "",
       "torrentFile": "",
-      "size": "57.7 MiB",
-      "sizeBytes": 60502835,
-      "seeders": 5,
-      "leechers": 1,
-      "completed": 42,
-      "date": "2026-11-29 06:07",
-      "category": "Anime",
-      "provider": "Nyaa",
-      "providerId": "nyaa",
-      "detailsUrl": "/view/2191566",
-      "description": "",
-      "query": "windows"
-    },
-    {
-      "name": "9 Disgaea PC Games Bundle [Windows][Cracked]",
-      "magnet": "",
-      "torrentFile": "",
-      "size": "13.2 GiB",
-      "sizeBytes": 14173392077,
+      "size": "302.0 MiB",
+      "sizeBytes": 316669952,
       "seeders": 4,
-      "leechers": 2,
-      "completed": 1259,
-      "date": "2023-06-05 00:12",
+      "leechers": 0,
+      "completed": 133,
+      "date": "2025-04-01 09:54",
       "category": "Anime",
       "provider": "Nyaa",
       "providerId": "nyaa",
-      "detailsUrl": "/view/1679300#comments",
+      "detailsUrl": "/view/1954600#comments",
       "description": "",
       "query": "windows"
     },
@@ -519,19 +502,19 @@
       "query": "windows"
     },
     {
-      "name": "1 [WOWmd-raw] Candy Box (Windows 95)",
+      "name": "9 Disgaea PC Games Bundle [Windows][Cracked]",
       "magnet": "",
       "torrentFile": "",
-      "size": "302.0 MiB",
-      "sizeBytes": 316669952,
+      "size": "13.2 GiB",
+      "sizeBytes": 14173392077,
       "seeders": 3,
-      "leechers": 0,
-      "completed": 133,
-      "date": "2025-04-01 09:54",
+      "leechers": 1,
+      "completed": 1259,
+      "date": "2023-06-05 00:12",
       "category": "Anime",
       "provider": "Nyaa",
       "providerId": "nyaa",
-      "detailsUrl": "/view/1954600#comments",
+      "detailsUrl": "/view/1679300#comments",
       "description": "",
       "query": "windows"
     }
