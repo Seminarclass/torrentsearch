@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:21:39.866Z",
+  "generatedAt": "2026-12-22T21:45:02.153Z",
   "queries": [
     "ubuntu",
     "debian",
@@ -19,77 +19,77 @@
       "name": "Academic Torrents",
       "hits": 0,
       "ok": true,
-      "totalMs": 885
+      "totalMs": 514
     },
     {
       "id": "archive",
       "name": "Internet Archive",
       "hits": 0,
       "ok": true,
-      "totalMs": 990
+      "totalMs": 530
     },
     {
       "id": "linuxtracker",
       "name": "LinuxTracker",
       "hits": 0,
       "ok": true,
-      "totalMs": 2590
+      "totalMs": 2686
     },
     {
       "id": "eztv",
       "name": "EZTV",
       "hits": 0,
       "ok": true,
-      "totalMs": 383
+      "totalMs": 442
     },
     {
       "id": "nyaa",
       "name": "Nyaa",
       "hits": 191,
       "ok": true,
-      "totalMs": 7973
+      "totalMs": 8896
     },
     {
       "id": "yts",
       "name": "YTS",
       "hits": 0,
       "ok": true,
-      "totalMs": 104
+      "totalMs": 482
     },
     {
       "id": "knaben",
       "name": "Knaben",
       "hits": 0,
       "ok": true,
-      "totalMs": 1368
+      "totalMs": 2642
     },
     {
       "id": "bitsearch",
       "name": "BitSearch",
       "hits": 0,
       "ok": true,
-      "totalMs": 398
+      "totalMs": 551
     },
     {
       "id": "tokyotoshokan",
       "name": "TokyoToshokan",
       "hits": 0,
       "ok": true,
-      "totalMs": 538
+      "totalMs": 687
     },
     {
       "id": "torrentdownload",
       "name": "TorrentDownload",
       "hits": 0,
       "ok": true,
-      "totalMs": 480
+      "totalMs": 543
     },
     {
       "id": "1337x",
       "name": "1337x",
       "hits": 0,
       "ok": true,
-      "totalMs": 1941
+      "totalMs": 2520
     }
   ],
   "results": [
@@ -100,7 +100,7 @@
       "size": "624.0 MiB",
       "sizeBytes": 654311424,
       "seeders": 0,
-      "leechers": 3,
+      "leechers": 2,
       "completed": 0,
       "date": "2009-11-03 07:03",
       "category": "Anime",
@@ -133,8 +133,8 @@
       "torrentFile": "",
       "size": "456.4 MiB",
       "sizeBytes": 478570086,
-      "seeders": 5,
-      "leechers": 1,
+      "seeders": 4,
+      "leechers": 0,
       "completed": 193,
       "date": "2026-11-14 12:17",
       "category": "Anime",
@@ -150,7 +150,7 @@
       "torrentFile": "",
       "size": "99.4 MiB",
       "sizeBytes": 104228454,
-      "seeders": 3,
+      "seeders": 2,
       "leechers": 0,
       "completed": 28,
       "date": "2015-03-06 16:33",
@@ -269,8 +269,8 @@
       "torrentFile": "",
       "size": "1.1 GiB",
       "sizeBytes": 1181116006,
-      "seeders": 95,
-      "leechers": 2,
+      "seeders": 93,
+      "leechers": 1,
       "completed": 2424,
       "date": "2026-09-05 09:05",
       "category": "Anime",
@@ -298,12 +298,29 @@
       "query": "arch"
     },
     {
+      "name": "3 An Archdemon's Dilemma - How To Love Your Elf Bride v01-15 (2019-2026) (Digital) (1r0n, Ushi)",
+      "magnet": "",
+      "torrentFile": "",
+      "size": "8.5 GiB",
+      "sizeBytes": 9126805504,
+      "seeders": 61,
+      "leechers": 15,
+      "completed": 668,
+      "date": "2026-12-17 01:22",
+      "category": "Anime",
+      "provider": "Nyaa",
+      "providerId": "nyaa",
+      "detailsUrl": "/view/2198223#comments",
+      "description": "",
+      "query": "arch"
+    },
+    {
       "name": "[ToonsHub] Honzuki no Gekokujou S04E15 1080p AMZN WEB-DL DDP2.0 H.264 (Ascendance of a Bookworm: Adopted Daughter of an Archduke)",
       "magnet": "",
       "torrentFile": "",
       "size": "1.1 GiB",
       "sizeBytes": 1181116006,
-      "seeders": 62,
+      "seeders": 59,
       "leechers": 0,
       "completed": 2293,
       "date": "2026-07-25 09:02",
@@ -315,29 +332,12 @@
       "query": "arch"
     },
     {
-      "name": "3 An Archdemon's Dilemma - How To Love Your Elf Bride v01-15 (2019-2026) (Digital) (1r0n, Ushi)",
-      "magnet": "",
-      "torrentFile": "",
-      "size": "8.5 GiB",
-      "sizeBytes": 9126805504,
-      "seeders": 58,
-      "leechers": 18,
-      "completed": 660,
-      "date": "2026-12-17 01:22",
-      "category": "Anime",
-      "provider": "Nyaa",
-      "providerId": "nyaa",
-      "detailsUrl": "/view/2198223#comments",
-      "description": "",
-      "query": "arch"
-    },
-    {
       "name": "[ToonsHub] Honzuki no Gekokujou S04E14 1080p AMZN WEB-DL DDP2.0 H.264 (Ascendance of a Bookworm: Adopted Daughter of an Archduke)",
       "magnet": "",
       "torrentFile": "",
       "size": "1.1 GiB",
       "sizeBytes": 1181116006,
-      "seeders": 55,
+      "seeders": 54,
       "leechers": 0,
       "completed": 2080,
       "date": "2026-07-18 09:02",
@@ -354,8 +354,8 @@
       "torrentFile": "",
       "size": "1.4 GiB",
       "sizeBytes": 1503238554,
-      "seeders": 36,
-      "leechers": 1,
+      "seeders": 35,
+      "leechers": 0,
       "completed": 1533,
       "date": "2026-08-30 03:09",
       "category": "Anime",
@@ -371,7 +371,7 @@
       "torrentFile": "",
       "size": "1.4 GiB",
       "sizeBytes": 1503238554,
-      "seeders": 34,
+      "seeders": 35,
       "leechers": 0,
       "completed": 969,
       "date": "2026-07-18 09:31",
@@ -388,7 +388,7 @@
       "torrentFile": "",
       "size": "1.4 GiB",
       "sizeBytes": 1503238554,
-      "seeders": 34,
+      "seeders": 35,
       "leechers": 0,
       "completed": 975,
       "date": "2026-07-25 09:32",
@@ -405,9 +405,9 @@
       "torrentFile": "",
       "size": "11.8 GiB",
       "sizeBytes": 12670153523,
-      "seeders": 18,
-      "leechers": 1,
-      "completed": 7872,
+      "seeders": 26,
+      "leechers": 3,
+      "completed": 7875,
       "date": "2024-04-26 20:13",
       "category": "Anime",
       "provider": "Nyaa",
@@ -422,9 +422,9 @@
       "torrentFile": "",
       "size": "18.0 GiB",
       "sizeBytes": 19327352832,
-      "seeders": 14,
-      "leechers": 4,
-      "completed": 5186,
+      "seeders": 15,
+      "leechers": 3,
+      "completed": 5187,
       "date": "2024-04-26 21:44",
       "category": "Anime",
       "provider": "Nyaa",
@@ -456,7 +456,7 @@
       "torrentFile": "",
       "size": "874.5 MiB",
       "sizeBytes": 916979712,
-      "seeders": 5,
+      "seeders": 7,
       "leechers": 0,
       "completed": 186,
       "date": "2026-09-21 20:14",
@@ -464,6 +464,23 @@
       "provider": "Nyaa",
       "providerId": "nyaa",
       "detailsUrl": "/view/2164743#comments",
+      "description": "",
+      "query": "windows"
+    },
+    {
+      "name": "1 [WOWmd-raw] Candy Box (Windows 95)",
+      "magnet": "",
+      "torrentFile": "",
+      "size": "302.0 MiB",
+      "sizeBytes": 316669952,
+      "seeders": 5,
+      "leechers": 0,
+      "completed": 133,
+      "date": "2025-04-01 09:54",
+      "category": "Anime",
+      "provider": "Nyaa",
+      "providerId": "nyaa",
+      "detailsUrl": "/view/1954600#comments",
       "description": "",
       "query": "windows"
     },
@@ -498,23 +515,6 @@
       "provider": "Nyaa",
       "providerId": "nyaa",
       "detailsUrl": "/view/1262215",
-      "description": "",
-      "query": "windows"
-    },
-    {
-      "name": "│2D.G.F.│ ＊自炊品 [160826] [5pb.／ホビボックス] STEINS；GATE 0 -シュタインズ・ゲート・ゼロ- for Windows PC DL版 + 同梱特典 RemixMedley",
-      "magnet": "",
-      "torrentFile": "",
-      "size": "6.9 GiB",
-      "sizeBytes": 7408818586,
-      "seeders": 3,
-      "leechers": 0,
-      "completed": 3170,
-      "date": "2016-09-08 05:46",
-      "category": "Anime",
-      "provider": "Nyaa",
-      "providerId": "nyaa",
-      "detailsUrl": "/view/848204",
       "description": "",
       "query": "windows"
     }
