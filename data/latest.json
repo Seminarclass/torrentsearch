@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T21:43:38.756Z",
+  "generatedAt": "2026-12-24T02:05:00.943Z",
   "queries": [
     "ubuntu",
     "debian",
@@ -19,77 +19,77 @@
       "name": "Academic Torrents",
       "hits": 0,
       "ok": true,
-      "totalMs": 1364
+      "totalMs": 852
     },
     {
       "id": "archive",
       "name": "Internet Archive",
       "hits": 0,
       "ok": true,
-      "totalMs": 7749
+      "totalMs": 552
     },
     {
       "id": "linuxtracker",
       "name": "LinuxTracker",
       "hits": 0,
       "ok": true,
-      "totalMs": 2791
+      "totalMs": 2867
     },
     {
       "id": "eztv",
       "name": "EZTV",
       "hits": 0,
       "ok": true,
-      "totalMs": 333
+      "totalMs": 666
     },
     {
       "id": "nyaa",
       "name": "Nyaa",
       "hits": 191,
       "ok": true,
-      "totalMs": 7821
+      "totalMs": 8190
     },
     {
       "id": "yts",
       "name": "YTS",
       "hits": 0,
       "ok": true,
-      "totalMs": 473
+      "totalMs": 623
     },
     {
       "id": "knaben",
       "name": "Knaben",
       "hits": 0,
       "ok": true,
-      "totalMs": 1876
+      "totalMs": 2333
     },
     {
       "id": "bitsearch",
       "name": "BitSearch",
       "hits": 0,
       "ok": true,
-      "totalMs": 489
+      "totalMs": 844
     },
     {
       "id": "tokyotoshokan",
       "name": "TokyoToshokan",
       "hits": 0,
       "ok": true,
-      "totalMs": 526
+      "totalMs": 885
     },
     {
       "id": "torrentdownload",
       "name": "TorrentDownload",
       "hits": 0,
       "ok": true,
-      "totalMs": 562
+      "totalMs": 976
     },
     {
       "id": "1337x",
       "name": "1337x",
       "hits": 0,
       "ok": true,
-      "totalMs": 2184
+      "totalMs": 4774
     }
   ],
   "results": [
@@ -134,8 +134,8 @@
       "size": "456.4 MiB",
       "sizeBytes": 478570086,
       "seeders": 4,
-      "leechers": 0,
-      "completed": 195,
+      "leechers": 1,
+      "completed": 196,
       "date": "2026-11-14 12:17",
       "category": "Anime",
       "provider": "Nyaa",
@@ -158,23 +158,6 @@
       "provider": "Nyaa",
       "providerId": "nyaa",
       "detailsUrl": "/view/662994",
-      "description": "",
-      "query": "linux"
-    },
-    {
-      "name": "4 EPUBShelf v2.0.0 [A light novel manager][Linux, Windows, macOS]",
-      "magnet": "",
-      "torrentFile": "",
-      "size": "413.3 MiB",
-      "sizeBytes": 433376461,
-      "seeders": 2,
-      "leechers": 2,
-      "completed": 189,
-      "date": "2026-10-15 14:00",
-      "category": "Anime",
-      "provider": "Nyaa",
-      "providerId": "nyaa",
-      "detailsUrl": "/view/2174277#comments",
       "description": "",
       "query": "linux"
     },
@@ -230,6 +213,23 @@
       "query": "linux"
     },
     {
+      "name": "4 EPUBShelf v2.0.0 [A light novel manager][Linux, Windows, macOS]",
+      "magnet": "",
+      "torrentFile": "",
+      "size": "413.3 MiB",
+      "sizeBytes": 433376461,
+      "seeders": 1,
+      "leechers": 1,
+      "completed": 189,
+      "date": "2026-10-15 14:00",
+      "category": "Anime",
+      "provider": "Nyaa",
+      "providerId": "nyaa",
+      "detailsUrl": "/view/2174277#comments",
+      "description": "",
+      "query": "linux"
+    },
+    {
       "name": "[4LS]ks_a1_[linux-x86][FFD2F7FD].tar.bz2",
       "magnet": "",
       "torrentFile": "",
@@ -253,7 +253,7 @@
       "size": "2.9 GiB",
       "sizeBytes": 3113851290,
       "seeders": 0,
-      "leechers": 1,
+      "leechers": 2,
       "completed": 0,
       "date": "2010-12-21 21:28",
       "category": "Anime",
@@ -269,7 +269,7 @@
       "torrentFile": "",
       "size": "1.1 GiB",
       "sizeBytes": 1181116006,
-      "seeders": 92,
+      "seeders": 93,
       "leechers": 0,
       "completed": 2424,
       "date": "2026-09-05 09:05",
@@ -286,7 +286,7 @@
       "torrentFile": "",
       "size": "1.0 GiB",
       "sizeBytes": 1073741824,
-      "seeders": 81,
+      "seeders": 84,
       "leechers": 0,
       "completed": 2430,
       "date": "2026-08-08 09:02",
@@ -315,29 +315,12 @@
       "query": "arch"
     },
     {
-      "name": "3 An Archdemon's Dilemma - How To Love Your Elf Bride v01-15 (2019-2026) (Digital) (1r0n, Ushi)",
-      "magnet": "",
-      "torrentFile": "",
-      "size": "8.5 GiB",
-      "sizeBytes": 9126805504,
-      "seeders": 58,
-      "leechers": 16,
-      "completed": 688,
-      "date": "2026-12-17 01:22",
-      "category": "Anime",
-      "provider": "Nyaa",
-      "providerId": "nyaa",
-      "detailsUrl": "/view/2198223#comments",
-      "description": "",
-      "query": "arch"
-    },
-    {
       "name": "[ToonsHub] Honzuki no Gekokujou S04E14 1080p AMZN WEB-DL DDP2.0 H.264 (Ascendance of a Bookworm: Adopted Daughter of an Archduke)",
       "magnet": "",
       "torrentFile": "",
       "size": "1.1 GiB",
       "sizeBytes": 1181116006,
-      "seeders": 55,
+      "seeders": 57,
       "leechers": 0,
       "completed": 2080,
       "date": "2026-07-18 09:02",
@@ -349,6 +332,23 @@
       "query": "arch"
     },
     {
+      "name": "3 An Archdemon's Dilemma - How To Love Your Elf Bride v01-15 (2019-2026) (Digital) (1r0n, Ushi)",
+      "magnet": "",
+      "torrentFile": "",
+      "size": "8.5 GiB",
+      "sizeBytes": 9126805504,
+      "seeders": 55,
+      "leechers": 16,
+      "completed": 691,
+      "date": "2026-12-17 01:22",
+      "category": "Anime",
+      "provider": "Nyaa",
+      "providerId": "nyaa",
+      "detailsUrl": "/view/2198223#comments",
+      "description": "",
+      "query": "arch"
+    },
+    {
       "name": "[Yameii] Ascendance of a Bookworm - S04E18 v2 [English Dub] [CR WEB-DL 1080p H264 AAC] [4C163B0F] (Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan o Erande Iraremasen - Ryoushu no Youjo | Adopted Daughter of an Archduke)",
       "magnet": "",
       "torrentFile": "",
@@ -356,7 +356,7 @@
       "sizeBytes": 1503238554,
       "seeders": 39,
       "leechers": 0,
-      "completed": 1540,
+      "completed": 1541,
       "date": "2026-08-30 03:09",
       "category": "Anime",
       "provider": "Nyaa",
@@ -371,7 +371,7 @@
       "torrentFile": "",
       "size": "1.4 GiB",
       "sizeBytes": 1503238554,
-      "seeders": 32,
+      "seeders": 33,
       "leechers": 0,
       "completed": 970,
       "date": "2026-07-18 09:31",
@@ -388,7 +388,7 @@
       "torrentFile": "",
       "size": "1.4 GiB",
       "sizeBytes": 1503238554,
-      "seeders": 32,
+      "seeders": 31,
       "leechers": 0,
       "completed": 976,
       "date": "2026-07-25 09:32",
@@ -405,9 +405,9 @@
       "torrentFile": "",
       "size": "11.8 GiB",
       "sizeBytes": 12670153523,
-      "seeders": 24,
-      "leechers": 2,
-      "completed": 7882,
+      "seeders": 25,
+      "leechers": 1,
+      "completed": 7883,
       "date": "2024-04-26 20:13",
       "category": "Anime",
       "provider": "Nyaa",
@@ -422,9 +422,9 @@
       "torrentFile": "",
       "size": "18.0 GiB",
       "sizeBytes": 19327352832,
-      "seeders": 13,
-      "leechers": 4,
-      "completed": 5195,
+      "seeders": 17,
+      "leechers": 3,
+      "completed": 5196,
       "date": "2024-04-26 21:44",
       "category": "Anime",
       "provider": "Nyaa",
@@ -439,7 +439,7 @@
       "torrentFile": "",
       "size": "434.3 MiB",
       "sizeBytes": 455396557,
-      "seeders": 7,
+      "seeders": 8,
       "leechers": 0,
       "completed": 354,
       "date": "2025-09-18 17:31",
@@ -456,7 +456,7 @@
       "torrentFile": "",
       "size": "13.2 GiB",
       "sizeBytes": 14173392077,
-      "seeders": 5,
+      "seeders": 6,
       "leechers": 3,
       "completed": 1260,
       "date": "2023-06-05 00:12",
@@ -464,6 +464,23 @@
       "provider": "Nyaa",
       "providerId": "nyaa",
       "detailsUrl": "/view/1679300#comments",
+      "description": "",
+      "query": "windows"
+    },
+    {
+      "name": "1 [WOWmd-raw] Candy Box (Windows 95)",
+      "magnet": "",
+      "torrentFile": "",
+      "size": "302.0 MiB",
+      "sizeBytes": 316669952,
+      "seeders": 4,
+      "leechers": 0,
+      "completed": 133,
+      "date": "2025-04-01 09:54",
+      "category": "Anime",
+      "provider": "Nyaa",
+      "providerId": "nyaa",
+      "detailsUrl": "/view/1954600#comments",
       "description": "",
       "query": "windows"
     },
@@ -485,36 +502,19 @@
       "query": "windows"
     },
     {
-      "name": "1 [WOWmd-raw] Candy Box (Windows 95)",
+      "name": "Black Magic [Windows 95 PC / 1997] (ブラックマジック) 士郎正宗/SHIROW Masamune,",
       "magnet": "",
       "torrentFile": "",
-      "size": "302.0 MiB",
-      "sizeBytes": 316669952,
-      "seeders": 3,
+      "size": "23.6 MiB",
+      "sizeBytes": 24746394,
+      "seeders": 4,
       "leechers": 0,
-      "completed": 133,
-      "date": "2025-04-01 09:54",
+      "completed": 427,
+      "date": "2020-02-01 11:49",
       "category": "Anime",
       "provider": "Nyaa",
       "providerId": "nyaa",
-      "detailsUrl": "/view/1954600#comments",
-      "description": "",
-      "query": "windows"
-    },
-    {
-      "name": "3 Vampire Hurts (ヴァンパイアハーツ) PC Game (Windows 98/ME/2000/XP) [JPN] (2002)",
-      "magnet": "",
-      "torrentFile": "",
-      "size": "689.4 MiB",
-      "sizeBytes": 722888294,
-      "seeders": 3,
-      "leechers": 1,
-      "completed": 312,
-      "date": "2020-01-05 00:55",
-      "category": "Anime",
-      "provider": "Nyaa",
-      "providerId": "nyaa",
-      "detailsUrl": "/view/1209354#comments",
+      "detailsUrl": "/view/1217160",
       "description": "",
       "query": "windows"
     }
