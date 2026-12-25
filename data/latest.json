@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:46:10.346Z",
+  "generatedAt": "2026-12-25T16:08:16.659Z",
   "queries": [
     "ubuntu",
     "debian",
@@ -19,77 +19,77 @@
       "name": "Academic Torrents",
       "hits": 0,
       "ok": true,
-      "totalMs": 1016
+      "totalMs": 850
     },
     {
       "id": "archive",
       "name": "Internet Archive",
       "hits": 0,
       "ok": true,
-      "totalMs": 958
+      "totalMs": 1029
     },
     {
       "id": "linuxtracker",
       "name": "LinuxTracker",
       "hits": 0,
       "ok": true,
-      "totalMs": 2352
+      "totalMs": 2467
     },
     {
       "id": "eztv",
       "name": "EZTV",
       "hits": 0,
       "ok": true,
-      "totalMs": 367
+      "totalMs": 378
     },
     {
       "id": "nyaa",
       "name": "Nyaa",
       "hits": 191,
       "ok": true,
-      "totalMs": 7997
+      "totalMs": 7955
     },
     {
       "id": "yts",
       "name": "YTS",
       "hits": 0,
       "ok": true,
-      "totalMs": 620
+      "totalMs": 612
     },
     {
       "id": "knaben",
       "name": "Knaben",
       "hits": 0,
       "ok": true,
-      "totalMs": 1521
+      "totalMs": 1370
     },
     {
       "id": "bitsearch",
       "name": "BitSearch",
       "hits": 0,
       "ok": true,
-      "totalMs": 512
+      "totalMs": 504
     },
     {
       "id": "tokyotoshokan",
       "name": "TokyoToshokan",
       "hits": 0,
       "ok": true,
-      "totalMs": 552
+      "totalMs": 495
     },
     {
       "id": "torrentdownload",
       "name": "TorrentDownload",
       "hits": 0,
       "ok": true,
-      "totalMs": 486
+      "totalMs": 530
     },
     {
       "id": "1337x",
       "name": "1337x",
       "hits": 0,
       "ok": true,
-      "totalMs": 2274
+      "totalMs": 2051
     }
   ],
   "results": [
@@ -100,7 +100,7 @@
       "size": "624.0 MiB",
       "sizeBytes": 654311424,
       "seeders": 0,
-      "leechers": 2,
+      "leechers": 4,
       "completed": 0,
       "date": "2009-11-03 07:03",
       "category": "Anime",
@@ -116,7 +116,7 @@
       "torrentFile": "",
       "size": "16.2 GiB",
       "sizeBytes": 17394617549,
-      "seeders": 4,
+      "seeders": 5,
       "leechers": 0,
       "completed": 268,
       "date": "2022-02-03 14:26",
@@ -133,7 +133,7 @@
       "torrentFile": "",
       "size": "456.4 MiB",
       "sizeBytes": 478570086,
-      "seeders": 5,
+      "seeders": 4,
       "leechers": 2,
       "completed": 198,
       "date": "2026-11-14 12:17",
@@ -167,7 +167,7 @@
       "torrentFile": "",
       "size": "67.1 MiB",
       "sizeBytes": 70359450,
-      "seeders": 2,
+      "seeders": 1,
       "leechers": 0,
       "completed": 271,
       "date": "2014-12-25 18:57",
@@ -253,7 +253,7 @@
       "size": "777.4 MiB",
       "sizeBytes": 815162982,
       "seeders": 0,
-      "leechers": 0,
+      "leechers": 1,
       "completed": 100,
       "date": "2020-11-12 05:15",
       "category": "Anime",
@@ -286,7 +286,7 @@
       "torrentFile": "",
       "size": "1.0 GiB",
       "sizeBytes": 1073741824,
-      "seeders": 81,
+      "seeders": 85,
       "leechers": 0,
       "completed": 2430,
       "date": "2026-08-08 09:02",
@@ -298,12 +298,29 @@
       "query": "arch"
     },
     {
+      "name": "[JMAX] [2026.12.25] TVアニメ「スピリットサークル」OPテーマ「ZendaiMimon」／Girls Archives. [FLAC 48kHz/24bit]",
+      "magnet": "",
+      "torrentFile": "",
+      "size": "43.9 MiB",
+      "sizeBytes": 46032486,
+      "seeders": 68,
+      "leechers": 11,
+      "completed": 676,
+      "date": "2026-12-24 15:01",
+      "category": "Anime",
+      "provider": "Nyaa",
+      "providerId": "nyaa",
+      "detailsUrl": "/view/2200684",
+      "description": "",
+      "query": "arch"
+    },
+    {
       "name": "[ToonsHub] Honzuki no Gekokujou S04E15 1080p AMZN WEB-DL DDP2.0 H.264 (Ascendance of a Bookworm: Adopted Daughter of an Archduke)",
       "magnet": "",
       "torrentFile": "",
       "size": "1.1 GiB",
       "sizeBytes": 1181116006,
-      "seeders": 65,
+      "seeders": 63,
       "leechers": 0,
       "completed": 2293,
       "date": "2026-07-25 09:02",
@@ -315,31 +332,14 @@
       "query": "arch"
     },
     {
-      "name": "[JMAX] [2026.12.25] TVアニメ「スピリットサークル」OPテーマ「ZendaiMimon」／Girls Archives. [FLAC 48kHz/24bit]",
-      "magnet": "",
-      "torrentFile": "",
-      "size": "43.9 MiB",
-      "sizeBytes": 46032486,
-      "seeders": 64,
-      "leechers": 9,
-      "completed": 544,
-      "date": "2026-12-24 15:01",
-      "category": "Anime",
-      "provider": "Nyaa",
-      "providerId": "nyaa",
-      "detailsUrl": "/view/2200684",
-      "description": "",
-      "query": "arch"
-    },
-    {
       "name": "3 An Archdemon's Dilemma - How To Love Your Elf Bride v01-15 (2019-2026) (Digital) (1r0n, Ushi)",
       "magnet": "",
       "torrentFile": "",
       "size": "8.5 GiB",
       "sizeBytes": 9126805504,
-      "seeders": 62,
-      "leechers": 13,
-      "completed": 712,
+      "seeders": 63,
+      "leechers": 17,
+      "completed": 718,
       "date": "2026-12-17 01:22",
       "category": "Anime",
       "provider": "Nyaa",
@@ -371,7 +371,7 @@
       "torrentFile": "",
       "size": "1.4 GiB",
       "sizeBytes": 1503238554,
-      "seeders": 36,
+      "seeders": 35,
       "leechers": 0,
       "completed": 1545,
       "date": "2026-08-30 03:09",
@@ -383,19 +383,19 @@
       "query": "arch"
     },
     {
-      "name": "Ascendance of a Bookworm S04E15 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR) (Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen - Ryoushu no Youjo,Ascendance of a Bookworm: Adopted Daughter of an Archduke)",
+      "name": "Ascendance of a Bookworm S04E13 VOSTFR 1080p WEB x264 AAC -Tsundere-Raws (CR) (Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan wo Erandeiraremasen - Ryoushu no Youjo,Ascendance of a Bookworm: Adopted Daughter of an Archduke)",
       "magnet": "",
       "torrentFile": "",
       "size": "1.4 GiB",
       "sizeBytes": 1503238554,
-      "seeders": 34,
+      "seeders": 30,
       "leechers": 0,
-      "completed": 976,
-      "date": "2026-07-25 09:32",
+      "completed": 933,
+      "date": "2026-07-11 09:34",
       "category": "Anime",
       "provider": "Nyaa",
       "providerId": "nyaa",
-      "detailsUrl": "/view/2137027",
+      "detailsUrl": "/view/2130928",
       "description": "",
       "query": "arch"
     },
@@ -405,9 +405,9 @@
       "torrentFile": "",
       "size": "11.8 GiB",
       "sizeBytes": 12670153523,
-      "seeders": 23,
+      "seeders": 26,
       "leechers": 2,
-      "completed": 7888,
+      "completed": 7889,
       "date": "2024-04-26 20:13",
       "category": "Anime",
       "provider": "Nyaa",
@@ -422,9 +422,9 @@
       "torrentFile": "",
       "size": "18.0 GiB",
       "sizeBytes": 19327352832,
-      "seeders": 15,
+      "seeders": 14,
       "leechers": 1,
-      "completed": 5202,
+      "completed": 5203,
       "date": "2024-04-26 21:44",
       "category": "Anime",
       "provider": "Nyaa",
@@ -439,7 +439,7 @@
       "torrentFile": "",
       "size": "434.3 MiB",
       "sizeBytes": 455396557,
-      "seeders": 5,
+      "seeders": 8,
       "leechers": 0,
       "completed": 354,
       "date": "2025-09-18 17:31",
@@ -456,7 +456,7 @@
       "torrentFile": "",
       "size": "874.5 MiB",
       "sizeBytes": 916979712,
-      "seeders": 4,
+      "seeders": 6,
       "leechers": 0,
       "completed": 188,
       "date": "2026-09-21 20:14",
@@ -473,7 +473,7 @@
       "torrentFile": "",
       "size": "302.0 MiB",
       "sizeBytes": 316669952,
-      "seeders": 3,
+      "seeders": 4,
       "leechers": 0,
       "completed": 133,
       "date": "2025-04-01 09:54",
@@ -481,6 +481,23 @@
       "provider": "Nyaa",
       "providerId": "nyaa",
       "detailsUrl": "/view/1954600#comments",
+      "description": "",
+      "query": "windows"
+    },
+    {
+      "name": "│2D.G.F.│ ＊自炊品 [160826] [5pb.／ホビボックス] STEINS；GATE 0 -シュタインズ・ゲート・ゼロ- for Windows PC DL版 + 同梱特典 RemixMedley",
+      "magnet": "",
+      "torrentFile": "",
+      "size": "6.9 GiB",
+      "sizeBytes": 7408818586,
+      "seeders": 3,
+      "leechers": 0,
+      "completed": 3172,
+      "date": "2016-09-08 05:46",
+      "category": "Anime",
+      "provider": "Nyaa",
+      "providerId": "nyaa",
+      "detailsUrl": "/view/848204",
       "description": "",
       "query": "windows"
     },
@@ -498,23 +515,6 @@
       "provider": "Nyaa",
       "providerId": "nyaa",
       "detailsUrl": "/view/1679300#comments",
-      "description": "",
-      "query": "windows"
-    },
-    {
-      "name": "Black Magic [Windows 95 PC / 1997] (ブラックマジック) 士郎正宗/SHIROW Masamune,",
-      "magnet": "",
-      "torrentFile": "",
-      "size": "23.6 MiB",
-      "sizeBytes": 24746394,
-      "seeders": 3,
-      "leechers": 0,
-      "completed": 427,
-      "date": "2020-02-01 11:49",
-      "category": "Anime",
-      "provider": "Nyaa",
-      "providerId": "nyaa",
-      "detailsUrl": "/view/1217160",
       "description": "",
       "query": "windows"
     }
