@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T16:42:38.669Z",
+  "generatedAt": "2026-12-30T22:35:38.796Z",
   "queries": [
     "ubuntu",
     "debian",
@@ -19,77 +19,77 @@
       "name": "Academic Torrents",
       "hits": 0,
       "ok": true,
-      "totalMs": 478
+      "totalMs": 477
     },
     {
       "id": "archive",
       "name": "Internet Archive",
       "hits": 0,
       "ok": true,
-      "totalMs": 1867
+      "totalMs": 2622
     },
     {
       "id": "linuxtracker",
       "name": "LinuxTracker",
       "hits": 0,
       "ok": false,
-      "totalMs": 80017
+      "totalMs": 80019
     },
     {
       "id": "eztv",
       "name": "EZTV",
       "hits": 0,
       "ok": true,
-      "totalMs": 354
+      "totalMs": 355
     },
     {
       "id": "nyaa",
       "name": "Nyaa",
       "hits": 191,
       "ok": true,
-      "totalMs": 6771
+      "totalMs": 6978
     },
     {
       "id": "yts",
       "name": "YTS",
       "hits": 0,
       "ok": true,
-      "totalMs": 179
+      "totalMs": 130
     },
     {
       "id": "knaben",
       "name": "Knaben",
       "hits": 0,
       "ok": true,
-      "totalMs": 2363
+      "totalMs": 2382
     },
     {
       "id": "bitsearch",
       "name": "BitSearch",
       "hits": 0,
       "ok": true,
-      "totalMs": 449
+      "totalMs": 409
     },
     {
       "id": "tokyotoshokan",
       "name": "TokyoToshokan",
       "hits": 0,
       "ok": true,
-      "totalMs": 495
+      "totalMs": 436
     },
     {
       "id": "torrentdownload",
       "name": "TorrentDownload",
       "hits": 0,
       "ok": true,
-      "totalMs": 464
+      "totalMs": 473
     },
     {
       "id": "1337x",
       "name": "1337x",
       "hits": 0,
       "ok": true,
-      "totalMs": 1641
+      "totalMs": 1600
     }
   ],
   "results": [
@@ -100,7 +100,7 @@
       "size": "624.0 MiB",
       "sizeBytes": 654311424,
       "seeders": 0,
-      "leechers": 1,
+      "leechers": 2,
       "completed": 0,
       "date": "2009-11-03 07:03",
       "category": "Anime",
@@ -117,7 +117,7 @@
       "size": "16.2 GiB",
       "sizeBytes": 17394617549,
       "seeders": 4,
-      "leechers": 1,
+      "leechers": 0,
       "completed": 268,
       "date": "2022-02-03 14:26",
       "category": "Anime",
@@ -162,19 +162,19 @@
       "query": "linux"
     },
     {
-      "name": "(一般書籍) [開発] Linuxコマンドリファレンス.pdf",
+      "name": "4 EPUBShelf v2.0.0 [A light novel manager][Linux, Windows, macOS]",
       "magnet": "",
       "torrentFile": "",
-      "size": "67.1 MiB",
-      "sizeBytes": 70359450,
-      "seeders": 1,
-      "leechers": 0,
-      "completed": 271,
-      "date": "2014-12-25 18:57",
+      "size": "413.3 MiB",
+      "sizeBytes": 433376461,
+      "seeders": 2,
+      "leechers": 1,
+      "completed": 190,
+      "date": "2026-10-15 14:00",
       "category": "Anime",
       "provider": "Nyaa",
       "providerId": "nyaa",
-      "detailsUrl": "/view/638686",
+      "detailsUrl": "/view/2174277#comments",
       "description": "",
       "query": "linux"
     },
@@ -213,19 +213,19 @@
       "query": "linux"
     },
     {
-      "name": "4 EPUBShelf v2.0.0 [A light novel manager][Linux, Windows, macOS]",
+      "name": "(一般書籍) [開発] Linuxコマンドリファレンス.pdf",
       "magnet": "",
       "torrentFile": "",
-      "size": "413.3 MiB",
-      "sizeBytes": 433376461,
-      "seeders": 1,
-      "leechers": 1,
-      "completed": 190,
-      "date": "2026-10-15 14:00",
+      "size": "67.1 MiB",
+      "sizeBytes": 70359450,
+      "seeders": 0,
+      "leechers": 0,
+      "completed": 271,
+      "date": "2014-12-25 18:57",
       "category": "Anime",
       "provider": "Nyaa",
       "providerId": "nyaa",
-      "detailsUrl": "/view/2174277#comments",
+      "detailsUrl": "/view/638686",
       "description": "",
       "query": "linux"
     },
@@ -269,7 +269,7 @@
       "torrentFile": "",
       "size": "1.1 GiB",
       "sizeBytes": 1181116006,
-      "seeders": 104,
+      "seeders": 102,
       "leechers": 0,
       "completed": 2424,
       "date": "2026-09-05 09:05",
@@ -286,7 +286,7 @@
       "torrentFile": "",
       "size": "1.0 GiB",
       "sizeBytes": 1073741824,
-      "seeders": 85,
+      "seeders": 84,
       "leechers": 0,
       "completed": 2430,
       "date": "2026-08-08 09:02",
@@ -303,7 +303,7 @@
       "torrentFile": "",
       "size": "1.1 GiB",
       "sizeBytes": 1181116006,
-      "seeders": 70,
+      "seeders": 68,
       "leechers": 0,
       "completed": 2294,
       "date": "2026-07-25 09:02",
@@ -315,12 +315,29 @@
       "query": "arch"
     },
     {
+      "name": "3 An Archdemon's Dilemma - How To Love Your Elf Bride v01-15 (2019-2026) (Digital) (1r0n, Ushi)",
+      "magnet": "",
+      "torrentFile": "",
+      "size": "8.5 GiB",
+      "sizeBytes": 9126805504,
+      "seeders": 60,
+      "leechers": 7,
+      "completed": 781,
+      "date": "2026-12-17 01:22",
+      "category": "Anime",
+      "provider": "Nyaa",
+      "providerId": "nyaa",
+      "detailsUrl": "/view/2198223#comments",
+      "description": "",
+      "query": "arch"
+    },
+    {
       "name": "[ToonsHub] Honzuki no Gekokujou S04E14 1080p AMZN WEB-DL DDP2.0 H.264 (Ascendance of a Bookworm: Adopted Daughter of an Archduke)",
       "magnet": "",
       "torrentFile": "",
       "size": "1.1 GiB",
       "sizeBytes": 1181116006,
-      "seeders": 59,
+      "seeders": 54,
       "leechers": 0,
       "completed": 2081,
       "date": "2026-07-18 09:02",
@@ -332,29 +349,12 @@
       "query": "arch"
     },
     {
-      "name": "3 An Archdemon's Dilemma - How To Love Your Elf Bride v01-15 (2019-2026) (Digital) (1r0n, Ushi)",
-      "magnet": "",
-      "torrentFile": "",
-      "size": "8.5 GiB",
-      "sizeBytes": 9126805504,
-      "seeders": 59,
-      "leechers": 13,
-      "completed": 781,
-      "date": "2026-12-17 01:22",
-      "category": "Anime",
-      "provider": "Nyaa",
-      "providerId": "nyaa",
-      "detailsUrl": "/view/2198223#comments",
-      "description": "",
-      "query": "arch"
-    },
-    {
       "name": "[Yameii] Ascendance of a Bookworm - S04E18 v2 [English Dub] [CR WEB-DL 1080p H264 AAC] [4C163B0F] (Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan o Erande Iraremasen - Ryoushu no Youjo | Adopted Daughter of an Archduke)",
       "magnet": "",
       "torrentFile": "",
       "size": "1.4 GiB",
       "sizeBytes": 1503238554,
-      "seeders": 37,
+      "seeders": 38,
       "leechers": 1,
       "completed": 1554,
       "date": "2026-08-30 03:09",
@@ -371,7 +371,7 @@
       "torrentFile": "",
       "size": "1.4 GiB",
       "sizeBytes": 1503238554,
-      "seeders": 35,
+      "seeders": 34,
       "leechers": 0,
       "completed": 980,
       "date": "2026-07-25 09:32",
@@ -388,7 +388,7 @@
       "torrentFile": "",
       "size": "1.4 GiB",
       "sizeBytes": 1503238554,
-      "seeders": 34,
+      "seeders": 32,
       "leechers": 0,
       "completed": 976,
       "date": "2026-07-18 09:31",
@@ -405,9 +405,9 @@
       "torrentFile": "",
       "size": "11.8 GiB",
       "sizeBytes": 12670153523,
-      "seeders": 24,
-      "leechers": 3,
-      "completed": 7927,
+      "seeders": 28,
+      "leechers": 5,
+      "completed": 7928,
       "date": "2024-04-26 20:13",
       "category": "Anime",
       "provider": "Nyaa",
@@ -422,7 +422,7 @@
       "torrentFile": "",
       "size": "18.0 GiB",
       "sizeBytes": 19327352832,
-      "seeders": 14,
+      "seeders": 19,
       "leechers": 5,
       "completed": 5240,
       "date": "2024-04-26 21:44",
@@ -439,7 +439,7 @@
       "torrentFile": "",
       "size": "434.3 MiB",
       "sizeBytes": 455396557,
-      "seeders": 8,
+      "seeders": 9,
       "leechers": 0,
       "completed": 354,
       "date": "2025-09-18 17:31",
@@ -456,7 +456,7 @@
       "torrentFile": "",
       "size": "874.5 MiB",
       "sizeBytes": 916979712,
-      "seeders": 5,
+      "seeders": 6,
       "leechers": 0,
       "completed": 198,
       "date": "2026-09-21 20:14",
@@ -473,9 +473,9 @@
       "torrentFile": "",
       "size": "13.2 GiB",
       "sizeBytes": 14173392077,
-      "seeders": 4,
-      "leechers": 3,
-      "completed": 1263,
+      "seeders": 5,
+      "leechers": 2,
+      "completed": 1264,
       "date": "2023-06-05 00:12",
       "category": "Anime",
       "provider": "Nyaa",
@@ -485,36 +485,19 @@
       "query": "windows"
     },
     {
-      "name": "Black Magic [Windows 95 PC / 1997] (ブラックマジック) 士郎正宗/SHIROW Masamune,",
+      "name": "2 [FOG] Fuuraiki 3/風雨来記3 JP Windows PC",
       "magnet": "",
       "torrentFile": "",
-      "size": "23.6 MiB",
-      "sizeBytes": 24746394,
+      "size": "7.4 GiB",
+      "sizeBytes": 7945689498,
       "seeders": 4,
       "leechers": 0,
-      "completed": 428,
-      "date": "2020-02-01 11:49",
+      "completed": 504,
+      "date": "2023-07-12 09:20",
       "category": "Anime",
       "provider": "Nyaa",
       "providerId": "nyaa",
-      "detailsUrl": "/view/1217160",
-      "description": "",
-      "query": "windows"
-    },
-    {
-      "name": "Windows 100% UTAU Perfect Master + Macne & Defo VBs [DVD]",
-      "magnet": "",
-      "torrentFile": "",
-      "size": "7.2 GiB",
-      "sizeBytes": 7730941133,
-      "seeders": 4,
-      "leechers": 0,
-      "completed": 496,
-      "date": "2020-07-12 23:36",
-      "category": "Anime",
-      "provider": "Nyaa",
-      "providerId": "nyaa",
-      "detailsUrl": "/view/1262215",
+      "detailsUrl": "/view/1691976#comments",
       "description": "",
       "query": "windows"
     },
@@ -532,6 +515,23 @@
       "provider": "Nyaa",
       "providerId": "nyaa",
       "detailsUrl": "/view/1954600#comments",
+      "description": "",
+      "query": "windows"
+    },
+    {
+      "name": "3 Vampire Hurts (ヴァンパイアハーツ) PC Game (Windows 98/ME/2000/XP) [JPN] (2002)",
+      "magnet": "",
+      "torrentFile": "",
+      "size": "689.4 MiB",
+      "sizeBytes": 722888294,
+      "seeders": 3,
+      "leechers": 1,
+      "completed": 312,
+      "date": "2020-01-05 00:55",
+      "category": "Anime",
+      "provider": "Nyaa",
+      "providerId": "nyaa",
+      "detailsUrl": "/view/1209354#comments",
       "description": "",
       "query": "windows"
     }
